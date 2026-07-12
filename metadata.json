@@ -1,0 +1,6 @@
+{
+  "name": "Polyglot Shadowing",
+  "description": "A language learning app that allows you to import YouTube videos and practice shadowing with dual subtitles.",
+  "requestFramePermissions": ["clipboard-read", "clipboard-write"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
